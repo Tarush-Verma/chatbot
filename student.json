@@ -1,0 +1,64 @@
+{
+  "role": "student",
+  "meta": "Student flow operations",
+  "intents": {
+    "add_log": {
+      "keywords": ["add log", "write log", "create log", "new log", "submit log"],
+      "steps": [
+        "Open your Student Dashboard.",
+        "Click 'Add Log Entry'.",
+        "Fill the required fields in the Log Modal.",
+        "Click 'Save Draft' OR 'Submit'.",
+        "Submitting will notify your assigned Faculty."
+      ]
+    },
+    "upload_proof": {
+      "keywords": ["upload proof", "submit proof", "upload file", "activity proof"],
+      "steps": [
+        "Go to 'Record Activity'.",
+        "Open the Activity Modal.",
+        "Click 'Upload Proof'.",
+        "Select your file and wait for upload progress.",
+        "If an upload error appears, retry or re-upload."
+      ]
+    },
+    "apply_internship": {
+      "keywords": ["apply internship", "apply for internship", "internship apply", "application internship"],
+      "steps": [
+        "Open the Internship Marketplace.",
+        "Select an internship card.",
+        "Click 'Apply'.",
+        "Attach portfolio (optional).",
+        "Click 'Submit Application'.",
+        "You will now see your application inside 'Application Status'."
+      ]
+    },
+    "delete_application": {
+      "keywords": ["delete application", "remove application", "cancel application"],
+      "steps": [
+        "Open 'Application Status'.",
+        "Select the internship application.",
+        "Click 'Delete Application'."
+      ]
+    },
+    "enroll_course": {
+      "keywords": ["enroll course", "join course", "start course"],
+      "steps": [
+        "Go to Courses Page.",
+        "Apply filters (paid / free / government).",
+        "Click on any Course Card.",
+        "Click 'Enroll' to join the course."
+      ]
+    },
+    "generate_report": {
+      "keywords": ["generate report", "nep report", "download report", "create report card"],
+      "steps": [
+        "Go to Reports Page.",
+        "Select internship and date range.",
+        "Click 'Generate PDF'.",
+        "Once ready, click 'Download PDF'.",
+        "If required, click 'Request Faculty Sign-off'."
+      ]
+    }
+  }
+}

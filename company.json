@@ -1,0 +1,23 @@
+{
+  "role": "company",
+  "intents": {
+    "create_internship": {
+      "keywords": ["create internship", "publish internship", "new internship"],
+      "steps": [
+        "Open Company Dashboard.",
+        "Click 'Create Internship Opening'.",
+        "Fill Opening Form.",
+        "Click 'Publish Opening'."
+      ]
+    },
+    "manage_applicants": {
+      "keywords": ["manage applicants", "applicants list", "candidate list"],
+      "steps": [
+        "Open 'Manage Applicants'.",
+        "Use filters to refine applicants.",
+        "Open candidate profiles for details."
+      ]
+    }
+  }
+}
+s

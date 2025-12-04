@@ -1,0 +1,30 @@
+{
+  "role": "faculty",
+  "intents": {
+    "create_class": {
+      "keywords": ["create class", "new class", "add class"],
+      "steps": [
+        "Open Faculty Dashboard.",
+        "Click 'Manage Classes'.",
+        "Click 'Create Class'.",
+        "Fill the 'Create Class Form' and save."
+      ]
+    },
+    "approve_log": {
+      "keywords": ["approve log", "approve student log"],
+      "steps": [
+        "Go to 'Pending Reviews'.",
+        "Open a submitted log.",
+        "Click 'Approve'."
+      ]
+    },
+    "request_changes": {
+      "keywords": ["request changes", "send back log", "reject log"],
+      "steps": [
+        "Open a submitted log.",
+        "Click 'Request Changes'.",
+        "Enter notes for the student."
+      ]
+    }
+  }
+}

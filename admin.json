@@ -1,0 +1,26 @@
+{
+  "role": "admin",
+  "intents": {
+    "add_faculty": {
+      "keywords": ["add faculty", "register faculty", "create faculty"],
+      "steps": [
+        "Go to Admin Dashboard.",
+        "Click 'Manage Faculty'.",
+        "Click 'Add Faculty'.",
+        "Fill the faculty details and save."
+      ]
+    },
+    "view_all_students": {
+      "keywords": ["view all students", "student records", "student list"],
+      "steps": ["Open 'Manage Students'.", "Click 'View All Student Data'."]
+    },
+    "force_add_student": {
+      "keywords": ["force add student", "manually add student"],
+      "steps": [
+        "Open 'Manage Classes'.",
+        "Click 'Force Add Student'.",
+        "Select class and student."
+      ]
+    }
+  }
+}

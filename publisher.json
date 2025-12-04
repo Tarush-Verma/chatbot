@@ -1,0 +1,22 @@
+{
+  "role": "publisher",
+  "intents": {
+    "create_course": {
+      "keywords": ["create course", "publish course", "new course"],
+      "steps": [
+        "Open Publisher Dashboard.",
+        "Click 'Create Course'.",
+        "Add course details.",
+        "Choose 'Publish Free' or 'Publish Paid'."
+      ]
+    },
+    "filter_courses": {
+      "keywords": ["filter courses", "course filters", "sort courses"],
+      "steps": [
+        "Open the Courses Page.",
+        "Use filters (free/paid/government).",
+        "View filtered course list."
+      ]
+    }
+  }
+}

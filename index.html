@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Smart Website Assistant</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Website Assistant</div>
+      <div class="controls-top">
+        <button id="darkToggle" class="icon-btn" title="Toggle dark mode">🌓</button>
+        <div class="role-box">
+          <label for="roleSelect" class="sr">Select role</label>
+          <div id="roleSelect" class="role-select">
+            <button class="role-btn" data-role="student">Student</button>
+            <button class="role-btn" data-role="faculty">Faculty</button>
+            <button class="role-btn" data-role="admin">Institute Admin</button>
+            <button class="role-btn" data-role="mentor">Mentor</button>
+            <button class="role-btn" data-role="company">Company</button>
+            <button class="role-btn" data-role="publisher">Publisher</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="left-panel">
+        <div id="roleStatus" class="role-status">Role not selected.</div>
+        <div class="info">
+          <h4>Tips</h4>
+          <ul>
+            <li>Choose your role to get flowchart-specific help</li>
+            <li>Try: "how to apply internship", "upload proof", "generate report"</li>
+            <li>Use the mic button to speak</li>
+          </ul>
+        </div>
+        <div class="recent" id="recentArea">
+          <h4>Recent queries</h4>
+          <div id="recentList"></div>
+        </div>
+      </aside>
+
+      <section class="chat-panel">
+        <div id="chatbox" class="chatbox" aria-live="polite"></div>
+
+        <div class="composer">
+          <div class="suggestions" id="suggestions"></div>
+
+          <div class="input-row">
+            <button id="micBtn" class="icon-btn" title="Voice input">🎤</button>
+            <input id="inputBox" placeholder="Ask anything related to your role..." autocomplete="off" />
+            <button id="sendBtn" class="primary">Send</button>
+            <button id="clearBtn" class="secondary">Clear</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-left">Hybrid: role-based answers → local JSON; general answers → Gemini.</div>
+      <div class="footer-right">Made pretty ✨</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+

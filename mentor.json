@@ -1,0 +1,17 @@
+{
+  "role": "mentor",
+  "intents": {
+    "set_availability": {
+      "keywords": ["set availability", "availability", "mentor availability"],
+      "steps": [
+        "Open Mentor Dashboard.",
+        "Click 'Set Availability'.",
+        "Choose available time slots and save."
+      ]
+    },
+    "chat_student": {
+      "keywords": ["mentor chat", "message student", "contact student"],
+      "steps": ["Open Mentor Chat.", "Select a student.", "Send or receive messages."]
+    }
+  }
+}
