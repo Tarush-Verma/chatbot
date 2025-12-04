@@ -1,7 +1,7 @@
 /* -------------------------
   CONFIG (insert your key here)
 ---------------------------- */
-const GEMINI_API_KEY = "AIzaSyD-xqaQBU-OeGP7QEf7Qa8emjQlgEJd2OE";
+const GEMINI_API_KEY = process.env;CHAT_APIKEY;
 
 /* -------------------------
   STATE + ELEMENTS
